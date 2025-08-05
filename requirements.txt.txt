@@ -1,0 +1,7 @@
+Python 3.7 Used, The project has been worked on in Visual Studio Code.Created by Gaja Kaushik [email- kaushikgaja2@gmail.com  (+91 7981545640) ]
+
+
+PYTHON LIBRARIES USED-
+pandas==1.5.3
+numpy==1.21.6
+scikit-learn==1.2.2
